@@ -1,0 +1,21 @@
+{
+  "name": "amo/php-async-http-client",
+  "description": "PHP SDK for HttpAsyncProxy",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.1",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-hash": "*",
+    "ramsey/uuid": "^4.7",
+    "symfony/http-foundation": "^7.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "PHPAsyncHttpClient\\": "src/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
